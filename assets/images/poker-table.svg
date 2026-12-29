@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="felt" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M16 0 32 16 16 32 0 16Z" fill="none" stroke="#003d20" stroke-width="2" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#07532b"/>
+  <rect width="1600" height="900" fill="url(#felt)"/>
+
+  <ellipse cx="800" cy="450" rx="790" ry="540" fill="#111512" stroke="#292d29" stroke-width="12"/>
+  <ellipse cx="800" cy="450" rx="758" ry="508" fill="none" stroke="#6d3829" stroke-width="20"/>
+  <ellipse cx="800" cy="450" rx="738" ry="488" fill="none" stroke="#cd7650" stroke-width="6"/>
+  <ellipse cx="800" cy="450" rx="726" ry="476" fill="#07552d" stroke="#214a30" stroke-width="4"/>
+  <ellipse cx="800" cy="450" rx="726" ry="476" fill="url(#felt)" opacity=".7"/>
+
+  <g fill="#a92f2b" stroke="#242824" stroke-width="8">
+    <circle cx="105" cy="145" r="38"/>
+    <circle cx="1495" cy="750" r="38"/>
+  </g>
+  <g fill="#343a36" stroke="#171b18" stroke-width="8">
+    <circle cx="1490" cy="150" r="38"/>
+    <circle cx="110" cy="755" r="38"/>
+  </g>
+  <g fill="none" stroke="#e8ddd0" stroke-width="4" stroke-dasharray="8 9">
+    <circle cx="105" cy="145" r="27"/>
+    <circle cx="1495" cy="750" r="27"/>
+    <circle cx="1490" cy="150" r="27"/>
+    <circle cx="110" cy="755" r="27"/>
+  </g>
+</svg>
