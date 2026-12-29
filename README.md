@@ -6,9 +6,9 @@ A lightweight **Blackjack** web game against the computer built with **Vanilla J
 
 All game logic lives in `assets/scripts/app.js` and focuses on:
 
-- **Module Pattern (IIFE) & `"use strict"`:** Encapsulates state and functions to avoid polluting the global scope and prevent accidental globals.
-- **Modern ES6+:** Uses `const`/`let`, arrow functions, template literals, and array methods (`forEach`, `splice`).
-- **Focused Functions:** Splits responsibilities across `createDeck()`, `getCard()`, `cardValue()`, `renderImageCard()`, `systemHit()`, `checkWinner()`, and `restartGame()`, using `Underscore.js` (`_.shuffle`) to shuffle the 52-card deck.
+- **Revealing Module Pattern (IIFE) & `"use strict"`:** Encapsulates game state and logic inside `blackjackModule`, exposing only `startGame` while preventing global scope pollution.
+- **Modern ES6+:** Uses `const`/`let`, arrow functions, default parameters, template literals, and array methods (`fill`, `forEach`, `splice`).
+- **Focused Functions:** Splits responsibilities across `createDeck()`, `getCard()`, `cardValue()`, `collectPoints()`, `renderImageCard()`, `systemHit()`, `checkWinner()`, `startGame()`, and `cleanGame()`, using `Underscore.js` (`_.shuffle`) to shuffle the 52-card deck.
 - **DOM & Event Handling:** Caches DOM references up front, dynamically renders card images, manages button states (`disabled`) per turn, and defers winner alerts with `setTimeout` so cards render first.
 
 ## Run Locally
